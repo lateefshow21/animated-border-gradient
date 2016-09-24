@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Border Gradient</title>
+  <style>
+    body { background: #f8f9fa; height: 100vh; margin: 0; display: flex; justify-content: center; align-items: center; }
+    .box { width: 300px; height: 200px; background: white; padding: 5px; border-radius: 20px; }
+    .border { background: conic-gradient(#ff6b6b, #4ecdc4, #45b7d1, #f9ca24); padding: 3px; border-radius: 20px; animation: rotate 4s linear infinite; }
+    @keyframes rotate { to { transform: rotate(360deg); } }
+  </style>
+</head>
+<body>
+  <div class="border"><div class="box"></div></div>
+</body>
+</html>
